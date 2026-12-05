@@ -7,9 +7,6 @@ An end-to-end multi-branch retail analytics pipeline modeled across **6 Dubai hy
 ## Executive Dashboard Preview
 
 ![Dubai Retail Executive Dashboard](Assets/executive_dashboard.png)
-
-*(Note: Ensure the image filename above matches the exact file inside your `Assets/` folder.)*
-
 ---
 
 ## Business Problem & Architecture
